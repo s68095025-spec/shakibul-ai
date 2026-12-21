@@ -1,17 +1,6 @@
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
-
-// Your web app's Firebase configuration
-const firebaseConfig = {
-  apiKey: "AIzaSyCpfCDsL50-3ovSdaK2FHWG_TrCv3_qAWo",
-  authDomain: "gen-lang-client-0551711629.firebaseapp.com",
-  projectId: "gen-lang-client-0551711629",
-  storageBucket: "gen-lang-client-0551711629.firebasestorage.app",
-  messagingSenderId: "1096130769656",
-  appId: "1:1096130769656:web:159f3ac0c7b0fbe41c810d"
-};
-
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
+// Supabase: Project Settings -> API
+// ONLY the Project URL and the "anon / publishable" key go here. They are designed to be public;
+// your data is protected by the Row Level Security rules in schema.sql.
+// NEVER put the "service_role" / "secret" key in this file or anywhere on the website.
+window.SUPABASE_URL = "YOUR_PROJECT_URL";
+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= "YOUR_ANON_PUBLIC_KEY";
